@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔥 فونت الموقع كامل */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 165px;
+  border-bottom: 1px solid #000;
+}
+
+.logo img {
+  height: 45px;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.nav a:visited {
+  color: black;
+}
+
+/* 🔥 أيقونات مثل الفيجما */
+.icons {
+  display: flex;
+  gap: 18px;
+}
+
+.icons i {
+  font-size: 15px;   /* أصغر وأنعم */
+  cursor: pointer;
+}
+
+/* CATEGORIES */
+.categories {
+  display: grid; /* 🔥 بدل flex */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 60px 165px; /* نفس المنتجات */
+  background: white;
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 100%;        /* 🔥 نفس المنتجات */
+  height: 220px;
+  object-fit: cover;
+}
+
+.card p {
+  margin-top: 12px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* BEST SELLERS */
+.best {
+  padding: 80px 165px;
+  text-align: center;
+}
+
+.best h2 {
+  margin-bottom: 30px;
+  margin-top: -20px;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+/* PRODUCTS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-align: left;
+}
+
+.product img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product h3 {
+  font-size: 13px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.product span {
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.product p {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+/* زر */
+.product button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.product button:hover {
+  background: black;
+  color: white;
+}
